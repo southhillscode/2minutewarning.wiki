@@ -6,7 +6,7 @@ Contributors:
 
 * Luke - View Manager
 * Diego - Model Manager
-* Zach - President
+* Zach - Controller Manager/President
 * Vitaly - Consultant
 * Jeramiah - Consultant
 * Natasha - Design Manager
