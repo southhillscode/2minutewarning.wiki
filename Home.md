@@ -15,3 +15,4 @@ Contributors:
 Every week we will put an update on the wiki describing the progress that the app has made!
 
 ### Week of Oct 2nd
+This week we instituted delegates to the project.  This was instrumental in setting a property for the picker view.  Now all classes can access this property and act accordingly.  Zach completed this code by adding the picker delegate to the ChangeScheduleView file.  This was ground breaking for the app!  Great job Zach!
