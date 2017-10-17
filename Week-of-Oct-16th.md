@@ -1,1 +1,0 @@
-* On simulator there is a screen shot command under the 'file' pull down menu or cmmd-S
