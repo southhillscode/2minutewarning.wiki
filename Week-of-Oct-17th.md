@@ -3,7 +3,7 @@
 1. When does 1st period start?
 2. Is there a break?
 3. How long is the break?
-4  Is there a lunch?
+4. Is there a lunch?
 5. How long is the lunch?
 6. Is there a rally?
 7. How long are the periods?
