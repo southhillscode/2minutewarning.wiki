@@ -9,3 +9,5 @@
 7. How long are the periods?
 
 When creating a schedule these things need to be answered.
+
+* For publishing, there is a screen shot command under the 'file' pull down menu or cmmd-S on the Xcode simulator.
