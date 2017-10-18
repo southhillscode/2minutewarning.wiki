@@ -1,3 +1,5 @@
+[GitHub Basics](https://drive.google.com/open?id=0B7K4wmsllAkSTndqcTFHa1JQVjg)
+
 * We are going to try to refactor the code this week.  The following is a list of questions to ask of each schedule:
 
 1. When does 1st period start?
