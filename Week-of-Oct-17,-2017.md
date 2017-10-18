@@ -8,7 +8,18 @@
 6. Is there a rally?
 7. How long are the periods?
 
-When creating a schedule these things need to be answered.
+or
+
+How many minutes are allocated to the educational day?  Is this constant?  Therefor:
+PeriodLength = (minutesInDay - break - lunch) / numberOfPeriodsInDay
+Start warning on (2) separate occasions, 7:45 or 9:50 (late Start).
+
+or
+
+Stick whole schedule in a database and forget it!
+
+
+When creating a schedule these things need to be considered.
 
 * For publishing, there is a screen shot command under the 'file' pull down menu or cmmd-S on the Xcode simulator. 
 
