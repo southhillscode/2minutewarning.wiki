@@ -5,4 +5,4 @@ Info Graphics for basic understanding.
 [GitHub Basics](https://drive.google.com/open?id=0B7K4wmsllAkSTndqcTFHa1JQVjg)  
   
 Everyone needs to watch the following video to understand workflow as a team on GitHub:
-[GitHub Tutorial with Terminal](https://www.youtube.com/watch?v=0fKg7e37bQE&feature=youtu.be&t=859)
+[GitHub Workflow Tutorial with Terminal](https://www.youtube.com/watch?v=0fKg7e37bQE&feature=youtu.be&t=859)
