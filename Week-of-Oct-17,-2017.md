@@ -12,6 +12,7 @@ or
 
 How many minutes are allocated to the educational day?  Is this constant?  Therefor:
 PeriodLength = (minutesInDay - break - lunch) / numberOfPeriodsInDay
+
 Start warning on (2) separate occasions, 7:45 or 9:50 (late Start).
 
 or
