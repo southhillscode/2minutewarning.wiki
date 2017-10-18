@@ -19,9 +19,6 @@ or
 
 Stick whole schedule in a database and forget it!
 
-
-When creating a schedule these things need to be considered.
-
 * For publishing, there is a screen shot command under the 'file' pull down menu or cmmd-S on the Xcode simulator. 
 
 * https://youtu.be/-auG-myu02Q?t=38m6s <- Part of Stanford video that we are utilizing to enhance our code.  This will bring no external changes, just make our code a little easier to upgrade.  Only the 'Model' will change.
