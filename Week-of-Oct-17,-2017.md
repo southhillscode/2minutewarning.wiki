@@ -6,12 +6,13 @@
 4. Is there a lunch?
 5. How long is the lunch?
 6. Is there a rally?
-7. How long are the periods?
+7. How long are the periods?  
+8. How long are the passing periods?
 
 or
 
 How many minutes are allocated to the educational day?  Is this constant?  Therefor:
-PeriodLength = (minutesInDay - break - lunch) / numberOfPeriodsInDay
+PeriodLength = (minutesInDay - break - lunch - PassingPeriods) / numberOfPeriodsInDay
 
 Start warning on (2) separate occasions, 7:45 or 9:50 (late Start).
 
