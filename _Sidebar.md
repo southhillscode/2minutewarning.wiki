@@ -1,2 +1,3 @@
+[Week of Oct 9th](https://github.com/southhillscode/2minutewarning/wiki/Week-of-Oct-9,-2017)  
 [Week of Oct 16th](https://github.com/southhillscode/2minutewarning/wiki/Week-of-Oct-17,-2017)  
 [Week of Oct 23rd](https://github.com/southhillscode/2minutewarning/wiki/Week-of-Oct-23,-2017)
