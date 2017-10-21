@@ -1,1 +1,1 @@
-[Week of Oct 23](#)
+[Week of Oct 23](https://github.com/southhillscode/2minutewarning/wiki/Week-of-Oct-23,-2017)
