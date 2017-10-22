@@ -5,4 +5,4 @@ Also, you need to have a #Slack account to keep up with app design stories.
 [#Slack](https://slack.com)  
 You will be invited into the SouthHillsCode.slack.com account to help develop our apps.  Please list your account name here and you will be invited.  
 
-![Refactor Code](Refactor Code) 
+`![Refactor Code](Refactor Code)` 
