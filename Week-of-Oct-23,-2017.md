@@ -8,4 +8,3 @@ You will be invited into the SouthHillsCode.slack.com account to help develop ou
 
 [Sign up with your email addresses](https://southhillscode.slack.com/signup) 
 
-[iOS DEV Template](2minutewarning/Apple UI Design Resources - iOS 11.pdf)
