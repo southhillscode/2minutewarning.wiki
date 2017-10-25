@@ -7,3 +7,5 @@ Also, you need to have a #Slack account to keep up with app design stories.
 You will be invited into the SouthHillsCode.slack.com account to help develop our apps.  Please use the following link to be invited to the group.
 
 [Sign up with your email addresses](https://southhillscode.slack.com/signup) 
+
+[iOS DEV Template](2minutewarning/Apple UI Design Resources - iOS 11.pdf)
