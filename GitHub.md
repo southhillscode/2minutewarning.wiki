@@ -1,4 +1,4 @@
-)******You need thorough understanding of Github to be allowed into this repository.  Please see the following study guides to assist you with this resource.******    
+******You need thorough understanding of Github to be allowed into this repository.  Please see the following study guides to assist you with this resource.******    
 
 
 Info Graphics for basic understanding.   
@@ -9,4 +9,4 @@ Everyone needs to watch the following video to understand workflow as a team on 
 
 [Terminal Commands](https://github.com/0nn0/terminal-mac-cheatsheet). 
 
-[Fireside Swift Podcast Dedicated to South Hills Code](https://t.co/cbG8zIK0rD
+[Fireside Swift Podcast Dedicated to South Hills Code](https://t.co/cbG8zIK0rD)
