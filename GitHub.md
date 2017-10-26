@@ -9,4 +9,5 @@ Everyone needs to watch the following video to understand workflow as a team on 
 
 [Terminal Commands](https://github.com/0nn0/terminal-mac-cheatsheet). 
 
+This podcast is about Github.  Listen to the podcast to get better at Github and listen for a special shout out to us near the end.
 [Fireside Swift Podcast Dedicated to South Hills Code](https://t.co/cbG8zIK0rD)
