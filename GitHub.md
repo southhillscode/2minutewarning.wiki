@@ -1,4 +1,4 @@
-******You need thorough understanding of Github to be allowed into this repository.  Please see the following study guides to assist you with this resource.******    
+[Fireside Swift Podcast Dedicated to South Hills Code](https://t.co/cbG8zIK0rD)******You need thorough understanding of Github to be allowed into this repository.  Please see the following study guides to assist you with this resource.******    
 
 
 Info Graphics for basic understanding.   
