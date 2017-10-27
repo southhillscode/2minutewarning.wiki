@@ -8,7 +8,7 @@ You will be invited into the SouthHillsCode.slack.com account to help develop ou
 
 [Sign up with your email addresses](https://southhillscode.slack.com/signup) 
 
-We want to deploy designs from the following sites:
+We want to deploy designs from the following sites:  
 [UIMovement](https://uimovement.com).  
  [Uplabs](https://www.uplabs.com). 
 
