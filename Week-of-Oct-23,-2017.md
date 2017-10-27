@@ -10,7 +10,7 @@ You will be invited into the SouthHillsCode.slack.com account to help develop ou
 
 We want to use designs on the following sites:
 
-[UIMovement](https://uimovement.com). 
-[Uplabs](https://www.uplabs.com). 
+[UIMovement](https://uimovement.com).  
+ [Uplabs](https://www.uplabs.com). 
 
 Take a look through these designs and try to find one that you want to institute into 2 minute warning.  If you don't know how to incorporate them find a YouTube vid on it.  
