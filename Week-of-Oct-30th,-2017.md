@@ -12,6 +12,6 @@ Fri - Git.
 
 We can switch the lesson around but all will be on playgrounds and hopefully will be used in accordance with how we will use them on our app.
 
-Swift Format
-***
+Use the following link to add an extension to the command line or Xcode to clean your code of spaces or errant tokens.  
+
 [Swift Format](https://github.com/nicklockwood/SwiftFormat/blob/master/README.md)
