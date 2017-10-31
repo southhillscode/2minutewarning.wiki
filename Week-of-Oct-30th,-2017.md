@@ -11,3 +11,7 @@ Thur - Dictionaries.
 Fri - Git. 
 
 We can switch the lesson around but all will be on playgrounds and hopefully will be used in accordance with how we will use them on our app.
+
+Swift Format
+***
+[Swift Format](https://github.com/nicklockwood/SwiftFormat/blob/master/README.md)
