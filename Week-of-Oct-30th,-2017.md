@@ -18,5 +18,6 @@ Use the following link to add an extension to the command line or Xcode to clean
 Use the following link to add a build scheme to Xcode to warn against bad conventions in your code.  
 [Swift Lint](https://github.com/realm/SwiftLint/blob/master/README.md). 
 
-[Getting Started with Cocoa Pods](https://www.raywenderlich.com/156971/cocoapods-tutorial-swift-getting-started). 
+[Getting Started with Cocoa Pods](https://www.raywenderlich.com/156971/cocoapods-tutorial-swift-getting-started).  
+ 
 [Cocoa Pods](https://cocoapods.org/?q=Time)  
