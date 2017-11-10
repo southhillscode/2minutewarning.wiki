@@ -2,5 +2,5 @@ This week I want you to take a deep dive on Architecture.  Our current architech
 
 [Discover Design Pattern (Architechture)](http://tech.gotinder.com/the-new-swipe-right-with-swift/)
 
-Example Apps Using Discover architecture:
+Example Apps Using Discover architecture:  
 [JoinVR APP](https://github.com/JoniVR/VerticalCardSwiper)
