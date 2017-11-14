@@ -5,5 +5,5 @@ This week I want you to take a deep dive on Architecture.  Our current architech
 Example Apps Using Discover architecture:  
 [JoinVR APP](https://github.com/JoniVR/VerticalCardSwiper) 
 
-South Hills Code mentioned in another Fireside Swift Podcast:
+South Hills Code mentioned in another Fireside Swift Podcast:  
 [Fireside Swift Episode 14](https://itunes.apple.com/us/podcast/ep-14-be-prepared-for-the-irs-audit/id1269435221?i=1000394598892&mt=2)
