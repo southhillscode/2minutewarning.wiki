@@ -10,7 +10,7 @@ Contributors:
 * Vitaly - Consultant
 * Jeramiah - Consultant
 * Natasha - Design Manager
-* Mark - Problem Solver
+* Mark - Refactor
 * Fitz - Advisor
 
 
