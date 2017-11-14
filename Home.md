@@ -10,6 +10,8 @@ Contributors:
 * Vitaly - Consultant
 * Jeramiah - Consultant
 * Natasha - Design Manager
+* Mark - Problem Solver
 * Fitz - Advisor
+
 
 Every week we will put an update on the wiki describing the progress that the app has made!
