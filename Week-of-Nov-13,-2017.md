@@ -10,4 +10,6 @@ The app should be approved in a week, hopefully we will see it in the App Store 
 [Create Milestones and Issues](https://guides.github.com/features/issues/)
 
 In the App Upload section, Apple make you put a support web address.  This is now a mandatory feature, so we need web development for this app.  We can use the SouthHillsCode.com address and web server.  We need someone to develop and manage this site for us.  Let's talk about it when we get back from break.
+
+[2 Minute Warning Website](http://2minutewarning.southhillscode.com)
      
