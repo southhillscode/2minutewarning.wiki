@@ -10,4 +10,4 @@ So I fixed it but I noticed (2) things about our code.  The 1st probably won't g
 
 Secondly, we get the following warning in the debugger when running our app!  I don't know if this will get us rejected by Apple.  Seems to have something to do with the Alert that pops up after you select a schedule.  We should clean this up.
 
-I have take new screen shots and I will resubmit the app for approval today (Monday).
+I have taken new screen shots and I will resubmit the app for approval today (Monday).
