@@ -5,3 +5,5 @@
 *****************************!
 
 We start our Thanksgiving off with a rejection note from Apple 👎. What we did is put up a prototype of ver. 2.0 by saying that "Custom Schedules" were a work in progress.  This is against the App Store rules (section 2.2).  So we need to take that part out. If you want to see the actual response from Apple go to Slack, I posted it there.
+
+So I fixed it but I noticed (2) things about our code.  The 1st probably won't get the app rejected but does allow Apple to get a feeling of "noviceness" about our team.  It seems that our formatting is a bit inconsistent.  So earlier I put a link up about Swift Format.  We need someone to run this on all our code, (I just did). It is fairly easy and you can set it up by going to the following link.  [Swift Format](https://github.com/nicklockwood/SwiftFormat/blob/master/README.md#command-line-tool) 
