@@ -10,4 +10,6 @@ So I fixed it but I noticed (2) things about our code.  The 1st probably won't g
 
 Secondly, we get the following warning in the debugger when running our app!  I don't know if this will get us rejected by Apple.  Seems to have something to do with the Alert that pops up after you select a schedule.  We should clean this up.
 
+Another issue is that we print a bunch of schedules to the debugger.  I think that our print statements should be removed.  However, if those print statements are in replacement of real code, then we should add the real code to that statement block!
+
 I have taken new screen shots and I will resubmit the app for approval today (Monday).
