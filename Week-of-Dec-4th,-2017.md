@@ -3,7 +3,7 @@
 Let's get our head around saving data to Apple's database called CoreData.  
 
 [Core Data - Bryan Advent](https://www.youtube.com/watch?v=bnxQQgHL1hM).  
-[App Download](https://github.com/brianadvent/PresentApp.git) <-- Working app with Database.
+[App Download](https://github.com/brianadvent/PresentApp.git) <-- Present Base app with Database.
 
 Back to Hegerty!  
 [Core Data](https://youtu.be/ssIpdu73p7A)
