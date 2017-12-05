@@ -10,5 +10,6 @@
  [Week of Nov 20th](https://github.com/southhillscode/2minutewarning/wiki/Week-of-Thanksgiving,-2017)  
 [Week of Nov 27th](https://github.com/southhillscode/2minutewarning/wiki/Week-of-Nov-27th,-2017).  
  [Week of Dec 4th](https://github.com/southhillscode/2minutewarning/wiki/Week-of-Dec-4th,-2017)
+* [This is how far we listened on Tuesday](https://youtu.be/ssIpdu73p7A?t=1241)
 
 [GitHub](https://github.com/southhillscode/2minutewarning/wiki/GitHub)
