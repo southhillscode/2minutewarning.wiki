@@ -7,4 +7,5 @@ Let's get our head around saving data to Apple's database called CoreData.
 
 Back to Hegerty!  
 [Core Data](https://youtu.be/ssIpdu73p7A). 
-* [This is how far we listened on Tuesday](https://youtu.be/ssIpdu73p7A?t=1241)
+* [This is how far we listened on Tuesday](https://youtu.be/ssIpdu73p7A?t=1241).  
+*[This is how far we listened on Wednesday](https://youtu.be/ssIpdu73p7A?t=2525)
