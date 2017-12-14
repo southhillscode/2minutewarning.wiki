@@ -3,5 +3,5 @@ As we prepare our Database for 2 Minute Warning we should really start to do Tes
 
 So if we start all our assertions in a test 1st then code, we might be more efficient and more safe with our coding.
 
-[Fireside Swift - Testing](https://itunes.apple.com/us/podcast/ep-19-you-dont-want-your-beta-testers-getting-bored/id1269435221?i=1000397298134&mt=2).
- [Ray Weinerlich Testing](https://youtu.be/SewTX1Rqklg)
+[Fireside Swift - Testing](https://itunes.apple.com/us/podcast/ep-19-you-dont-want-your-beta-testers-getting-bored/id1269435221?i=1000397298134&mt=2).  
+[Ray Weinerlich Testing](https://youtu.be/SewTX1Rqklg)
