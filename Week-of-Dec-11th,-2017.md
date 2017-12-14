@@ -7,4 +7,5 @@ So if we start all our assertions in a test 1st then code, we might be more effi
 [Ray Weinerlich Testing](https://youtu.be/SewTX1Rqklg). [Start Demo on Video](https://youtu.be/SewTX1Rqklg?t=307).  
 
 Do we want to turn 2 minute warning into an Android App?.  
-[Android Apps Using Kotlin ](https://developer.android.com/kotlin/get-started.html)
+[Android Apps Using Kotlin ](https://developer.android.com/kotlin/get-started.html). 
+[Google Play Console](https://play.google.com/apps/publish/?account=7131468134334152514#)
