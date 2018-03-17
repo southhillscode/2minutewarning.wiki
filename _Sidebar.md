@@ -12,7 +12,6 @@
  [Week of Dec 4th](https://github.com/southhillscode/2minutewarning/wiki/Week-of-Dec-4th,-2017).  
  [Week of Dec 11th](https://github.com/southhillscode/2minutewarning/wiki/Week-of-Dec-11th,-2017).   
  [Week of Dec 18th](https://github.com/southhillscode/2minutewarning/wiki/Week-of-Dec-18th,-2017).  
-
 [Week of March 12th, 2018](https://github.com/southhillscode/2minutewarning/wiki/Week-of-March-12th,-2018).
 
 
