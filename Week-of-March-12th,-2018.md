@@ -3,7 +3,8 @@ This week we started to utilize Google Firebase database.  If you haven't been f
 [Facebook Authentication](https://www.youtube.com/watch?v=D4Ex2QgBy4A).   
 [Email Sign up](https://www.youtube.com/watch?v=GA8K1YyAM5E&disable_polymer=true).  
 [Firebase Database](https://console.firebase.google.com/project/twominutewarning-79e3d/settings/general/ios:com.southhillscode.TwoMinuteWarning).  
-[Sign in with Google](https://www.youtube.com/watch?time_continue=15&v=PrXmRaoZmD4) 
+[Sign in with Google](https://www.youtube.com/watch?time_continue=15&v=PrXmRaoZmD4). 
+[All Sign Ins Github Repository Sample](https://github.com/firebase/FirebaseUI-iOS) 
 
 See Zach of Mr. Fitz for username and passwords.
 
